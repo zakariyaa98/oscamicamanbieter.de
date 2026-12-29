@@ -13,7 +13,7 @@ export const contentType = "image/png";
 // 1600x1600 PNG with a transparent background. Inlined as a data URL because the
 // satori renderer cannot reach the filesystem or network at request time.
 const logoDataUrl = `data:image/png;base64,${readFileSync(
-  join(process.cwd(), "public/images/logo/OSCam-iCam-OSCam-und-iCam-fuer-Enigma2-2.png")
+  join(process.cwd(), "public/images/logo/OSCam-iCam-Anbieter-und-iCam-fuer-Enigma2-2.png")
 ).toString("base64")}`;
 
 export default function Image() {

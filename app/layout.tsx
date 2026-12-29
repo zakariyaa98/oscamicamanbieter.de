@@ -69,7 +69,7 @@ const organizationJsonLd = {
   url: siteUrl,
   logo: {
     "@type": "ImageObject",
-    url: `${siteUrl}/images/logo/OSCam-iCam-OSCam-und-iCam-fuer-Enigma2-2.png`,
+    url: `${siteUrl}/images/logo/OSCam-iCam-Anbieter-und-iCam-fuer-Enigma2-2.png`,
     width: 1600,
     height: 1600,
   },

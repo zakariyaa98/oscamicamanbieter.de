@@ -1,83 +1,131 @@
 import type { Metadata } from "next";
-import Link from "next/link";
-import { Hero } from "@/components/sections/Hero";
-import { Benefits } from "@/components/sections/Benefits";
-import { TechShowcase } from "@/components/sections/TechShowcase";
-import { TechnologyGrid } from "@/components/sections/TechnologyGrid";
-import { Devices } from "@/components/sections/Devices";
-import { VisualBreak } from "@/components/sections/VisualBreak";
-import { Knowledge } from "@/components/sections/Knowledge";
-import { PlansPreview } from "@/components/sections/PlansPreview";
-import { PricingPreview } from "@/components/sections/PricingPreview";
-import { LatestArticles } from "@/components/sections/LatestArticles";
-import { FAQPreview } from "@/components/sections/FAQPreview";
-import { HomeFinalCTA } from "@/components/sections/HomeFinalCTA";
-import { Testimonials } from "@/components/sections/Testimonials";
-import { Container } from "@/components/ui/Container";
+import { DeviceShowcase } from "@/components/homepage/DeviceShowcase";
+import { HomeFaqAccordion } from "@/components/homepage/HomeFaq";
+import { HomeHero } from "@/components/homepage/HomeHero";
+import {
+  EnigmaSection,
+  ExplainedSection,
+  FinalCtaSection,
+  InstallationSection,
+  ProviderSection,
+  ReceiverFamiliesSection,
+  SubscriptionSection,
+  SupportSection,
+  WhyUsSection,
+} from "@/components/homepage/HomeSections";
+import { SITE_URL, faqItems } from "@/components/homepage/home-content";
+import { displaySerif } from "@/components/homepage/fonts";
+import styles from "@/components/homepage/home.module.css";
+import { HomeContainer, InlineLink, SectionHeading } from "@/components/homepage/primitives";
+
+const title = "OSCam iCam Anbieter – OSCam Anbieter & Subscription | Enigma2";
+const description =
+  "Ihr OSCam iCam Anbieter für Enigma2: OSCam Anbieter für VU+, Dreambox & Zgemma – Einrichtung, Konfiguration, Support und OSCam Subscription erklärt.";
+const ogImage = "/images/home page/oscam-vu-plus/oscam-vu-plus-uno-4k-se-frontdisplay.webp";
 
 export const metadata: Metadata = {
-  title: "OSCam iCam für Enigma2 – Installation, Einrichtung & Support",
-  description:
-    "OSCam iCam verständlich erklärt: Was OSCam und iCam sind, wie sie auf Enigma2-Receivern wie VU+, Dreambox und Zgemma funktionieren, plus Installation, Troubleshooting und technischer Support.",
-  alternates: {
-    canonical: "/",
+  title: { absolute: title },
+  description,
+  keywords: [
+    "OSCam iCam Anbieter",
+    "OSCam Anbieter",
+    "OSCam iCam",
+    "OSCam Subscription",
+    "OSCam für Enigma2",
+    "iCam für Enigma2",
+    "OSCam Installation",
+    "OSCam Konfiguration",
+    "OSCam VU+",
+    "OSCam Dreambox",
+    "OSCam Zgemma",
+  ],
+  alternates: { canonical: `${SITE_URL}/` },
+  openGraph: {
+    type: "website",
+    locale: "de_DE",
+    url: `${SITE_URL}/`,
+    siteName: "OSCam-iCam",
+    title,
+    description,
+    images: [
+      {
+        url: ogImage,
+        width: 1920,
+        height: 1280,
+        alt: "OSCam iCam Anbieter: VU+ Uno 4K SE Enigma2-Receiver mit OSCam im Frontdisplay",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+    images: [ogImage],
   },
 };
 
-// Organization/WebSite structured data now lives once, sitewide, in app/layout.tsx —
-// see the comment there. Keeping a second copy here would be duplicate JSON-LD on
-// the homepage specifically, which is exactly the kind of duplicate structured data
-// Google's Rich Results guidelines warn against.
+const webPageJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": `${SITE_URL}/#webpage`,
+      url: `${SITE_URL}/`,
+      name: title,
+      description,
+      inLanguage: "de-DE",
+      isPartOf: { "@id": `${SITE_URL}/#website` },
+      about: { "@id": `${SITE_URL}/#organization` },
+      primaryImageOfPage: { "@type": "ImageObject", url: encodeURI(`${SITE_URL}${ogImage}`) },
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${SITE_URL}/#faq`,
+      mainEntity: faqItems.map((f) => ({
+        "@type": "Question",
+        name: f.question,
+        acceptedAnswer: { "@type": "Answer", text: f.answer },
+      })),
+    },
+  ],
+};
 
 export default function Home() {
   return (
-    <>
-      <Hero />
-      <Benefits />
-      <TechShowcase />
-      <PlansPreview />
-      <TechnologyGrid />
-      <Devices />
-      <VisualBreak />
-      <Knowledge />
+    <div className={`${displaySerif.variable} ${styles.root}`}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageJsonLd) }} />
 
-      <section className="border-b border-border py-16 sm:py-20">
-        <Container className="grid gap-10 lg:grid-cols-2">
-          <div className="flex flex-col gap-3">
-            <h2 className="text-xl font-semibold tracking-tight text-foreground">OSCam iCam Anbieter</h2>
-            <p className="text-base leading-relaxed text-muted">
-              Worauf Sie bei Transparenz, Kompatibilität, Support und Sicherheit achten sollten,
-              erklären wir auf unserer Seite{" "}
-              <Link
-                href="/oscam-icam-anbieter"
-                className="text-aqua underline underline-offset-4 transition-colors hover:text-aqua-soft"
-              >
-                OSCam iCam Anbieter
-              </Link>
-              .
+      <HomeHero />
+      <ExplainedSection />
+      <ProviderSection />
+      <SubscriptionSection />
+      <EnigmaSection />
+      <DeviceShowcase />
+      <ReceiverFamiliesSection />
+      <InstallationSection />
+      <SupportSection />
+      <WhyUsSection />
+
+      <section id="faq" aria-labelledby="faq-title" className="scroll-mt-24 py-20 sm:py-28">
+        <HomeContainer className="grid [&>*]:min-w-0 gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+          <div className="lg:sticky lg:top-28 lg:self-start">
+            <SectionHeading
+              id="faq-title"
+              eyebrow="FAQ"
+              index="11"
+              title="Häufige Fragen zu OSCam, iCam und Enigma2"
+              intro="Kurze, ehrliche Antworten auf die Fragen, die uns am häufigsten gestellt werden."
+            />
+            <p className="mt-6 text-sm leading-relaxed text-[#8b8b94]">
+              Noch mehr Antworten finden Sie in unserer <InlineLink href="/faq">ausführlichen FAQ</InlineLink> oder
+              Sie <InlineLink href="/contact">schreiben uns direkt</InlineLink>.
             </p>
           </div>
-          <div className="flex flex-col gap-3">
-            <h2 className="text-xl font-semibold tracking-tight text-foreground">OSCam Reseller</h2>
-            <p className="text-base leading-relaxed text-muted">
-              Grundlagen, Anforderungen und Fragen, die Sie vorab klären sollten, finden Sie unter{" "}
-              <Link
-                href="/oscam-reseller"
-                className="text-aqua underline underline-offset-4 transition-colors hover:text-aqua-soft"
-              >
-                OSCam Reseller
-              </Link>
-              .
-            </p>
-          </div>
-        </Container>
+          <HomeFaqAccordion items={faqItems} />
+        </HomeContainer>
       </section>
 
-      <PricingPreview />
-      <HomeFinalCTA />
-      <Testimonials />
-      <LatestArticles />
-      <FAQPreview />
-    </>
+      <FinalCtaSection />
+    </div>
   );
 }

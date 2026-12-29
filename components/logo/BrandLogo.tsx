@@ -8,7 +8,7 @@ type BrandLogoProps = {
 
 // Official OSCam-iCam badge shipped in /public. The PNG is a square 1600x1600
 // image with a transparent background, so it sits on any surface unchanged.
-const LOGO_SRC = "/images/logo/OSCam-iCam-OSCam-und-iCam-fuer-Enigma2-2.png";
+const LOGO_SRC = "/images/logo/OSCam-iCam-Anbieter-und-iCam-fuer-Enigma2-2.png";
 const LOGO_ALT = "OSCam-iCam – OSCam und iCam für Enigma2";
 
 export function BrandLogo({ className, priority = false }: BrandLogoProps) {
