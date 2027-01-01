@@ -134,8 +134,9 @@ export function ProviderSection() {
             <p>
               Wichtig ist auch ein realistischer Blick auf die Rechtslage: Der Empfang verschlüsselter
               Pay-TV-Programme setzt immer ein eigenes, gültiges Abonnement beim jeweiligen Programmanbieter voraus.
-              Was wir als <InlineLink href="/oscam-icam-anbieter">OSCam iCam Anbieter</InlineLink> leisten, ist
-              Information, Einrichtung und technischer Support.
+              Was wir als OSCam iCam Anbieter leisten, ist Information, Einrichtung und technischer Support –
+              Umfang, Pakete und Preise finden Sie unter{" "}
+              <InlineLink href="/oscam-icam-kaufen">OSCam iCam kaufen</InlineLink>.
             </p>
           </div>
         </ScrollReveal>
@@ -735,8 +736,8 @@ export function FinalCtaSection() {
                   Kontakt aufnehmen
                   <ArrowIcon />
                 </Cta>
-                <Cta href="/oscam-icam-anbieter" variant="ghost">
-                  Mehr über OSCam iCam Anbieter
+                <Cta href="/oscam-icam-kaufen" variant="ghost">
+                  Pakete und Preise ansehen
                 </Cta>
               </div>
               <nav aria-label="Weiterführende Seiten" className="mt-10">

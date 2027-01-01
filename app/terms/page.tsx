@@ -19,11 +19,11 @@ export const metadata: Metadata = {
     url: "/terms",
     title: "AGB – Allgemeine Geschäftsbedingungen | OSCam-iCam",
     description: "Leistungsumfang, Zahlung, Haftung, geistiges Eigentum und geltendes Recht.",
-    images: [{ url: "https://oscam-icam.de/opengraph-image", width: 1200, height: 630 }],
+    images: [{ url: "https://oscamicamanbieter.shop/opengraph-image", width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
-    images: ["https://oscam-icam.de/opengraph-image"],
+    images: ["https://oscamicamanbieter.shop/opengraph-image"],
     title: "AGB – Allgemeine Geschäftsbedingungen | OSCam-iCam",
     description: "Leistungsumfang, Zahlung, Haftung, geistiges Eigentum und geltendes Recht.",
   },

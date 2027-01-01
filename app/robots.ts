@@ -14,6 +14,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: "/api/",
       },
     ],
-    sitemap: "https://oscam-icam.de/sitemap.xml",
+    sitemap: "https://oscamicamanbieter.shop/sitemap.xml",
   };
 }

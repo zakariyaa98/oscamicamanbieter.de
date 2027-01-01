@@ -20,11 +20,11 @@ export const metadata: Metadata = {
     url: "/refund-policy",
     title: "Rückerstattungsrichtlinie | OSCam-iCam",
     description: "Frist, Bedingungen und Ablauf für Rückerstattungsanfragen bei OSCam-iCam.",
-    images: [{ url: "https://oscam-icam.de/opengraph-image", width: 1200, height: 630 }],
+    images: [{ url: "https://oscamicamanbieter.shop/opengraph-image", width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
-    images: ["https://oscam-icam.de/opengraph-image"],
+    images: ["https://oscamicamanbieter.shop/opengraph-image"],
     title: "Rückerstattungsrichtlinie | OSCam-iCam",
     description: "Frist, Bedingungen und Ablauf für Rückerstattungsanfragen bei OSCam-iCam.",
   },

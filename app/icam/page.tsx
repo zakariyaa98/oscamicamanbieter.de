@@ -527,8 +527,8 @@ export default function IcamPage() {
               </figure>
               <p className="text-base leading-relaxed text-muted">
                 Ausführlich behandelt das die Seite{" "}
-                <Link href="/oscam-icam-anbieter" className="text-aqua underline underline-offset-4">
-                  OSCam iCam Anbieter
+                <Link href="/oscam-icam-kaufen" className="text-aqua underline underline-offset-4">
+                  OSCam iCam kaufen
                 </Link>
                 . Wer selbst Leistungen weitergeben möchte, findet Hinweise unter{" "}
                 <Link href="/oscam-reseller" className="text-aqua underline underline-offset-4">

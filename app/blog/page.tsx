@@ -19,11 +19,11 @@ export const metadata: Metadata = {
     url: "/blog",
     title: "Blog | OSCam-iCam",
     description: "Aktuelle Artikel rund um OSCam, iCam und Enigma2 — verständlich erklärt.",
-    images: [{ url: "https://oscam-icam.de/opengraph-image", width: 1200, height: 630 }],
+    images: [{ url: "https://oscamicamanbieter.shop/opengraph-image", width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
-    images: ["https://oscam-icam.de/opengraph-image"],
+    images: ["https://oscamicamanbieter.shop/opengraph-image"],
     title: "Blog | OSCam-iCam",
     description: "Aktuelle Artikel rund um OSCam, iCam und Enigma2 — verständlich erklärt.",
   },

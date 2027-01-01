@@ -19,11 +19,11 @@ export const metadata: Metadata = {
     url: "/privacy-policy",
     title: "Datenschutzerklärung | OSCam-iCam",
     description: "Welche Daten wir erheben, wie wir sie verwenden und welche Rechte Sie nach der DSGVO haben.",
-    images: [{ url: "https://oscam-icam.de/opengraph-image", width: 1200, height: 630 }],
+    images: [{ url: "https://oscamicamanbieter.shop/opengraph-image", width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
-    images: ["https://oscam-icam.de/opengraph-image"],
+    images: ["https://oscamicamanbieter.shop/opengraph-image"],
     title: "Datenschutzerklärung | OSCam-iCam",
     description: "Welche Daten wir erheben, wie wir sie verwenden und welche Rechte Sie nach der DSGVO haben.",
   },

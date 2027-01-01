@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { blogPosts } from "@/lib/blog-posts";
 
-const siteUrl = "https://oscam-icam.de";
+const siteUrl = "https://oscamicamanbieter.shop";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [
@@ -12,7 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/oscam-vu-plus`, changeFrequency: "monthly", priority: 0.7 },
     { url: `${siteUrl}/oscam-dreambox`, changeFrequency: "monthly", priority: 0.7 },
     { url: `${siteUrl}/oscam-zgemma`, changeFrequency: "monthly", priority: 0.7 },
-    { url: `${siteUrl}/oscam-icam-anbieter`, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${siteUrl}/oscam-icam-kaufen`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${siteUrl}/oscam-reseller`, changeFrequency: "monthly", priority: 0.7 },
     { url: `${siteUrl}/oscam-service`, changeFrequency: "monthly", priority: 0.8 },
     { url: `${siteUrl}/faq`, changeFrequency: "monthly", priority: 0.7 },

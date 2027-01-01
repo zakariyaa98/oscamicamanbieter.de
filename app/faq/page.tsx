@@ -19,11 +19,11 @@ export const metadata: Metadata = {
     url: "/faq",
     title: "Häufige Fragen zu OSCam & iCam | OSCam-iCam",
     description: "Antworten auf die wichtigsten Fragen zu OSCam, iCam, Receivern und Support.",
-    images: [{ url: "https://oscam-icam.de/opengraph-image", width: 1200, height: 630 }],
+    images: [{ url: "https://oscamicamanbieter.shop/opengraph-image", width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
-    images: ["https://oscam-icam.de/opengraph-image"],
+    images: ["https://oscamicamanbieter.shop/opengraph-image"],
     title: "Häufige Fragen zu OSCam & iCam | OSCam-iCam",
     description: "Antworten auf die wichtigsten Fragen zu OSCam, iCam, Receivern und Support.",
   },

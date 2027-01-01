@@ -9,7 +9,7 @@ const footerLinks = {
     { href: "/oscam", label: "OSCam" },
     { href: "/icam", label: "iCam" },
     { href: "/oscam-installieren", label: "OSCam installieren" },
-    { href: "/oscam-icam-anbieter", label: "OSCam iCam Anbieter" },
+    { href: "/oscam-icam-kaufen", label: "OSCam iCam kaufen" },
     { href: "/oscam-reseller", label: "OSCam Reseller" },
   ],
   Receiver: [
