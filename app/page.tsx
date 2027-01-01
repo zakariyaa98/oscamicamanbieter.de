@@ -17,6 +17,7 @@ import { SITE_URL, faqItems } from "@/components/homepage/home-content";
 import { displaySerif } from "@/components/homepage/fonts";
 import styles from "@/components/homepage/home.module.css";
 import { HomeContainer, InlineLink, SectionHeading } from "@/components/homepage/primitives";
+import { PricingTabs } from "@/components/plans/PricingTabs";
 
 const title = "OSCam iCam Anbieter – OSCam Anbieter & Subscription | Enigma2";
 const description =
@@ -96,6 +97,14 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageJsonLd) }} />
 
       <HomeHero />
+
+      {/* Same package table as /oscam-service (PricingTabs → featuredPlans), reused as-is. */}
+      <section id="pakete" aria-label="Pakete und Preise" className="scroll-mt-24 pt-4">
+        <HomeContainer>
+          <PricingTabs />
+        </HomeContainer>
+      </section>
+
       <ExplainedSection />
       <ProviderSection />
       <SubscriptionSection />
