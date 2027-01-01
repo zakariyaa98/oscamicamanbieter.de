@@ -21,7 +21,7 @@ export function HomeHero() {
         <div className="flex flex-col items-start">
           <p className="animate-fade-up inline-flex items-center gap-2.5 rounded-full border border-[#c9a961]/25 bg-[#c9a961]/[0.06] px-4 py-1.5 text-[12px] font-medium tracking-wide text-[#e6cf9a]">
             <span aria-hidden className="h-1.5 w-1.5 rounded-full bg-[#c9a961]" />
-            OSCam iCam Anbieter.de · Moderne Lösungen für Enigma2-Receiver
+            OSCam iCam Anbieter.shop · Moderne Lösungen für Enigma2-Receiver
           </p>
 
           <h1

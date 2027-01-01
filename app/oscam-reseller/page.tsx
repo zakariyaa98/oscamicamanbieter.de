@@ -20,9 +20,11 @@ export const metadata: Metadata = {
     url: "/oscam-reseller",
     title: "OSCam Reseller: Informationen für Partner und Händler",
     description: "Für wen sich ein Reseller-Modell eignet und was Sie vor dem Start prüfen sollten.",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
+    images: ["/opengraph-image"],
     title: "OSCam Reseller: Informationen für Partner und Händler",
     description: "Für wen sich ein Reseller-Modell eignet und was Sie vor dem Start prüfen sollten.",
   },

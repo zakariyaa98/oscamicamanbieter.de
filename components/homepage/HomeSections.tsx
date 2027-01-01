@@ -687,7 +687,7 @@ export function WhyUsSection() {
             align="center"
             title={
               <>
-                Warum <span className={styles.goldText}>OSCam iCam Anbieter.de</span>?
+                Warum <span className={styles.goldText}>OSCam iCam Anbieter.shop</span>?
               </>
             }
             intro="Keine großen Versprechen, sondern nachvollziehbare Stärken: Wissen, Klarheit und ein persönlicher Ansprechpartner."

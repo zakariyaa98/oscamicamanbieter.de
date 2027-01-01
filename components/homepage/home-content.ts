@@ -1,5 +1,5 @@
 export const SITE_URL = "https://oscamicamanbieter.shop";
-export const BRAND = "OSCam iCam Anbieter.de";
+export const BRAND = "OSCam iCam Anbieter.shop";
 
 export type Receiver = {
   name: string;
