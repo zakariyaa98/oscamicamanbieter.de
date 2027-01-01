@@ -1,3 +1,4 @@
+import { buildWhatsAppLink } from "@/lib/whatsapp";
 import styles from "./home.module.css";
 import { ArrowIcon, Cta, HomeContainer } from "./primitives";
 import { ReceiverIllustration } from "./ReceiverIllustration";
@@ -41,8 +42,8 @@ export function HomeHero() {
           </p>
 
           <div className="animate-fade-up-delay-3 mt-9 flex w-full flex-col gap-3 sm:w-auto sm:flex-row">
-            <Cta href="/contact">
-              Technische Beratung anfragen
+            <Cta href={buildWhatsAppLink("Hallo, ich möchte gerne ein Angebot kaufen.")} external>
+              Jetzt kaufen
               <ArrowIcon />
             </Cta>
             <Cta href="#receiver" variant="ghost">
