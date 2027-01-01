@@ -19,9 +19,9 @@ import styles from "@/components/homepage/home.module.css";
 import { HomeContainer, InlineLink, SectionHeading } from "@/components/homepage/primitives";
 import { PricingTabs } from "@/components/plans/PricingTabs";
 
-const title = "OSCam iCam Anbieter – OSCam Anbieter & Subscription | Enigma2";
+const title = "OSCam iCam Anbieter – Einrichtung & Support für Enigma2";
 const description =
-  "Ihr OSCam iCam Anbieter für Enigma2: OSCam Anbieter für VU+, Dreambox & Zgemma – Einrichtung, Konfiguration, Support und OSCam Subscription erklärt.";
+  "OSCam iCam Anbieter für Enigma2: Einrichtung, Konfiguration und Support für VU+, Dreambox und Zgemma – OSCam Subscription verständlich erklärt.";
 const ogImage = "/images/home page/oscam-vu-plus/oscam-vu-plus-uno-4k-se-frontdisplay.webp";
 
 export const metadata: Metadata = {
@@ -30,6 +30,7 @@ export const metadata: Metadata = {
   keywords: [
     "OSCam iCam Anbieter",
     "OSCam Anbieter",
+    "iCam Anbieter",
     "OSCam iCam",
     "OSCam Subscription",
     "OSCam für Enigma2",
@@ -99,8 +100,12 @@ export default function Home() {
       <HomeHero />
 
       {/* Same package table as /oscam-service (PricingTabs → featuredPlans), reused as-is. */}
-      <section id="pakete" aria-label="Pakete und Preise" className="scroll-mt-24 pt-4">
+      <section id="pakete" aria-labelledby="pakete-title" className="scroll-mt-24 pt-4">
         <HomeContainer>
+          <SectionHeading id="pakete-title" align="center" title="Service-Pakete im Überblick" />
+          <p className="mx-auto mt-5 mb-8 max-w-2xl text-center text-base leading-relaxed text-[#a3a3ab] sm:text-[17px]">
+            <InlineLink href="/oscam-icam-kaufen">Leistungsumfang und Preise im Detail</InlineLink>
+          </p>
           <PricingTabs />
         </HomeContainer>
       </section>

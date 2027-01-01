@@ -36,7 +36,9 @@ export function ExplainedSection() {
             </p>
             <p>
               Für Sie als Nutzer heißt das: Ohne ein funktionierendes OSCam-Grundsetup gibt es kein iCam. Erst wenn
-              Version, Image und Konfigurationsdateien zusammenpassen, arbeitet das System stabil. Ausführliche
+              Version, Image und Konfigurationsdateien zusammenpassen, arbeitet das System stabil. Genau hier setzt
+              die Arbeit eines OSCam iCam Anbieters an: prüfen, ob diese Bausteine zusammenpassen, und bei einer
+              sauberen Einrichtung unterstützen. Ausführliche
               Hintergründe finden Sie in unseren Ratgebern zu <InlineLink href="/oscam">OSCam</InlineLink> und zu{" "}
               <InlineLink href="/icam">iCam auf Enigma2</InlineLink>.
             </p>
@@ -129,7 +131,9 @@ export function ProviderSection() {
             <p>
               Wer nach einem OSCam Anbieter sucht, findet unzählige Angebote – aber nur wenige, die technisch sauber
               erklären, was sie tun. Ein seriöser Partner versteht Ihren Receiver, kennt die Eigenheiten der
-              verschiedenen Images und kann begründen, warum eine bestimmte Konfiguration sinnvoll ist.
+              verschiedenen Images und kann begründen, warum eine bestimmte Konfiguration sinnvoll ist. Das gilt für
+              einen reinen OSCam Anbieter genauso wie für einen iCam Anbieter, der zusätzlich die iCam-Unterstützung
+              einrichtet.
             </p>
             <p>
               Wichtig ist auch ein realistischer Blick auf die Rechtslage: Der Empfang verschlüsselter
@@ -177,8 +181,7 @@ export function SubscriptionSection() {
               um OSCam: Einrichtung, Pflege der Konfiguration, Hilfe bei Updates und Ansprechpartner bei Störungen.
             </p>
             <p>
-              Ähnliches gilt für Suchbegriffe wie „OSCam kaufen“ oder „OSCam iCam kaufen“. Gekauft wird nicht das
-              Programm, sondern Zeit und Fachwissen. Lassen Sie sich daher genau zeigen, welche Leistungen enthalten
+              Bezahlt wird also nicht das Programm, sondern Zeit und Fachwissen. Lassen Sie sich daher genau zeigen, welche Leistungen enthalten
               sind, für welche Receiver der Service gilt und wie Sie im Problemfall Unterstützung erhalten.
             </p>
             <p>
@@ -580,7 +583,7 @@ export function SupportSection() {
             id="support-title"
             eyebrow="Technischer Support"
             index="09"
-            title="Technischer Support, wenn der Receiver nicht mitspielt"
+            title="Technischer Support vom OSCam iCam Anbieter – wenn der Receiver nicht mitspielt"
           />
           <div className={`mt-8 text-[16px] leading-[1.8] text-[#b4b4bc] ${styles.prose}`}>
             <p>

@@ -37,8 +37,6 @@ export const metadata: Metadata = {
     "OSCam kaufen",
     "iCam kaufen",
     "iCam OSCam",
-    "OSCam iCam Anbieter",
-    "OSCam Anbieter",
     "OSCam iCam",
     "OSCam Preise",
     "OSCam iCam Preise",
@@ -430,9 +428,9 @@ const seriositaet = [
 
 const faqItems = [
   {
-    question: "Was ist ein OSCam iCam Anbieter?",
+    question: "Was ist enthalten, wenn ich OSCam iCam kaufe?",
     answer:
-      "Ein technischer Dienstleister, der bei Installation, Konfiguration oder laufendem Support rund um OSCam und iCam auf Enigma2-Receivern hilft. Der Begriff beschreibt die Art der Leistung, nicht ein bestimmtes Unternehmen. Die OSCam-Software selbst ist quelloffen und kostenlos.",
+      "Sie kaufen eine technische Dienstleistung, nicht die Software: Einrichtung und Konfiguration von OSCam und iCam auf Ihrem Enigma2-Receiver sowie technischen Support im Rahmen des gewählten Pakets. Zugangsdaten, Serverdaten oder Kanäle sind nicht enthalten. Die OSCam-Software selbst ist quelloffen und kostenlos.",
   },
   {
     question: "Was kostet es, OSCam iCam zu kaufen?",
@@ -457,12 +455,12 @@ const faqItems = [
       "Das hängt von Laufzeit und Betreuungsbedarf ab. Für eine einmalige Ersteinrichtung genügt oft „Starter“. Wer länger Begleitung möchte, wählt „Basic“ oder „Standard“. Für maximale Planungssicherheit über 24 Monate gibt es das „Beliebteste Angebot“.",
   },
   {
-    question: "Gibt es OSCam iCam Anbieter speziell für Deutschland?",
+    question: "Kann ich OSCam iCam in Deutschland kaufen?",
     answer:
       "OSCam-iCam richtet sich an deutschsprachige Nutzer und bietet Support auf Deutsch, erreichbar per WhatsApp. Wichtiger als der Standort ist, dass der Support Ihre Enigma2-Umgebung kennt und erreichbar ist.",
   },
   {
-    question: "Worauf sollte ich bei der Auswahl eines OSCam Anbieters achten?",
+    question: "Worauf sollte ich achten, bevor ich OSCam kaufe?",
     answer:
       "Auf transparente Paketinformationen, klare Preise, benannte technische Voraussetzungen, unterstützte Receiver und Images, einen verständlichen Ablauf, erreichbaren Support und Hinweise zu Backup und Konfiguration.",
   },
@@ -479,7 +477,7 @@ const faqItems = [
   {
     question: "Enthält ein Paket Zugangsdaten oder Kanäle?",
     answer:
-      "Nein. Ein seriöser OSCam iCam Anbieter liefert technische Unterstützung für Ihre eigene, rechtmäßig erworbene Zugangsberechtigung — keine Zugangsdaten, keine Serverdaten und keine Kanäle.",
+      "Nein. Ein seriöses Paket umfasst technische Unterstützung für Ihre eigene, rechtmäßig erworbene Zugangsberechtigung — keine Zugangsdaten, keine Serverdaten und keine Kanäle.",
   },
   {
     question: "Wie läuft der Support ab?",
@@ -487,9 +485,9 @@ const faqItems = [
       "Die Einrichtungspakete umfassen persönliche Fernunterstützung, die gemeinsame Konfiguration von oscam.conf, oscam.server und oscam.user, auf Wunsch Bouquets und EPG sowie Hilfe bei der Fehlersuche anhand Ihrer Logdateien. Das Support-Team ist auf Deutsch per WhatsApp erreichbar.",
   },
   {
-    question: "Was ist der Unterschied zwischen einem OSCam Anbieter und einem Reseller?",
+    question: "Was ist der Unterschied zwischen einem Kauf für den eigenen Receiver und einem Reseller-Modell?",
     answer:
-      "Ein Anbieter richtet sich an Endnutzer, die Hilfe für ihren eigenen Receiver suchen. Ein Reseller gibt technische Dienstleistungen im Rahmen eines Partnerprogramms an eigene Kunden weiter. Details dazu stehen auf der Seite zu OSCam Reseller.",
+      "Ein Einrichtungspaket richtet sich an Endnutzer, die Hilfe für ihren eigenen Receiver suchen. Ein Reseller gibt technische Dienstleistungen im Rahmen eines Partnerprogramms an eigene Kunden weiter. Details dazu stehen auf der Seite zu OSCam Reseller.",
   },
   {
     question: "Kann ich OSCam auch selbst einrichten?",
@@ -620,10 +618,12 @@ export default function OscamIcamKaufenPage() {
             <div className="flex flex-col gap-4 text-base leading-relaxed text-muted">
               <p>
                 Wer <strong className="text-foreground">OSCam iCam kaufen</strong> möchte, sucht in
-                der Regel keine Software, sondern einen{" "}
-                <strong className="text-foreground">OSCam iCam Anbieter</strong>: einen technischen
-                Dienstleister, der bei der Einrichtung, Konfiguration und Betreuung von OSCam und
-                iCam auf Enigma2-Receivern hilft. Die OSCam-Software selbst ist quelloffen und
+                der Regel keine Software, sondern die Dienstleistung eines{" "}
+                <Link href="/" className="text-aqua underline underline-offset-4">
+                  OSCam iCam Anbieters
+                </Link>
+                : technische Hilfe bei der Einrichtung, Konfiguration und Betreuung von OSCam und
+                iCam auf Enigma2-Receivern. Die OSCam-Software selbst ist quelloffen und
                 kostenlos — bezahlt wird die Dienstleistung, nicht das Programm. Das gilt genauso,
                 wenn Sie nach <strong className="text-foreground">OSCam kaufen</strong> oder{" "}
                 <strong className="text-foreground">iCam kaufen</strong> suchen: Gemeint ist
@@ -647,8 +647,8 @@ export default function OscamIcamKaufenPage() {
               </div>
               <p>
                 Im Folgenden finden Sie den genauen Leistungsumfang, die aktuellen Pakete mit Preisen,
-                einen Kompatibilitäts-Check für Ihren Receiver und die häufigsten Fehler bei
-                Anbieterwahl und Konfiguration. Allgemeine Grundlagen stehen unter{" "}
+                einen Kompatibilitäts-Check für Ihren Receiver und die häufigsten Fehler beim
+                Kauf und bei der Konfiguration. Allgemeine Grundlagen stehen unter{" "}
                 <Link href="/oscam" className="text-aqua underline underline-offset-4">
                   OSCam
                 </Link>{" "}
@@ -686,7 +686,7 @@ export default function OscamIcamKaufenPage() {
             {/* auf einen blick */}
             <section id="auf-einen-blick" className="flex scroll-mt-24 flex-col gap-4">
               <h2 className="text-2xl font-semibold tracking-tight text-foreground">
-                Bevor Sie OSCam iCam kaufen: Was ein guter Anbieter bieten sollte
+                Bevor Sie OSCam iCam kaufen: Was ein gutes Paket enthalten sollte
               </h2>
               <div className="grid gap-3 sm:grid-cols-2">
                 {aufEinenBlick.map((item) => (
@@ -722,10 +722,10 @@ export default function OscamIcamKaufenPage() {
                 ))}
               </dl>
               <p className="text-base leading-relaxed text-muted">
-                Anbieter unterscheiden sich im Umfang: Manche helfen nur einmalig bei der
+                Angebote unterscheiden sich im Umfang: Manche helfen nur einmalig bei der
                 Ersteinrichtung, andere begleiten über Monate hinweg, inklusive Updates und
-                Fehleranalyse. Der Begriff „OSCam iCam Anbieter“ sagt zunächst nichts über diesen
-                Umfang aus — deshalb ist die Paketbeschreibung so wichtig.
+                Fehleranalyse. Die Bezeichnung „Anbieter“ allein sagt nichts über diesen Umfang
+                aus — deshalb ist die Paketbeschreibung vor dem Kauf so wichtig.
               </p>
               <p className="text-base leading-relaxed text-muted">
                 Was ein Anbieter <strong className="text-foreground">nicht</strong> ist: eine Quelle
@@ -798,8 +798,7 @@ export default function OscamIcamKaufenPage() {
                 OSCam allein oder iCam OSCam – was Sie vor dem Kauf wissen sollten
               </h2>
               <p className="text-base leading-relaxed text-muted">
-                Ob von OSCam iCam oder iCam OSCam die Rede ist, meint dasselbe Setup. Auch „OSCam
-                Anbieter“ und „OSCam iCam Anbieter“ werden im Alltag oft synonym verwendet. Technisch gibt es einen
+                Ob von OSCam iCam oder iCam OSCam die Rede ist, meint dasselbe Setup. Technisch gibt es einen
                 feinen Unterschied: Ein reiner OSCam-Kontext kommt ohne die iCam-Komponente aus, ein
                 OSCam-iCam-Kontext bindet sie ausdrücklich ein. Das wirkt sich vor allem auf den
                 Konfigurations- und Abstimmungsaufwand aus.
@@ -812,10 +811,10 @@ export default function OscamIcamKaufenPage() {
                         Dimension
                       </th>
                       <th scope="col" className="border-b border-border px-4 py-3 font-semibold text-foreground">
-                        OSCam-Anbieter
+                        OSCam allein
                       </th>
                       <th scope="col" className="border-b border-border px-4 py-3 font-semibold text-foreground">
-                        OSCam iCam Anbieter
+                        iCam OSCam
                       </th>
                     </tr>
                   </thead>
@@ -854,8 +853,8 @@ export default function OscamIcamKaufenPage() {
               <p className="text-base leading-relaxed text-muted">
                 Im deutschsprachigen Raum ist Enigma2 auf Sat- und Kabelreceivern besonders
                 verbreitet, und viele Nutzer betreiben Geräte von VU+, Dreambox, Zgemma, GigaBlue
-                oder Octagon. Für die Suche nach einem <strong className="text-foreground">OSCam iCam
-                Anbieter in Deutschland</strong> ist deshalb weniger der Firmensitz entscheidend als
+                oder Octagon. Wer <strong className="text-foreground">OSCam iCam in Deutschland
+                kaufen</strong> möchte, für den ist deshalb weniger der Firmensitz entscheidend als
                 die Frage, ob der Support diese Geräte- und Image-Landschaft kennt.
               </p>
               <p className="text-base leading-relaxed text-muted">
@@ -1270,9 +1269,9 @@ export default function OscamIcamKaufenPage() {
             {/* fehler */}
             <section id="fehler" className="flex scroll-mt-24 flex-col gap-4">
               <h2 className="text-2xl font-semibold tracking-tight text-foreground">
-                Häufige Fehler bei Anbieterwahl und Konfiguration
+                Häufige Fehler beim Kauf und bei der Konfiguration
               </h2>
-              <h3 className="text-base font-semibold text-foreground">Bei der Auswahl eines OSCam Anbieters</h3>
+              <h3 className="text-base font-semibold text-foreground">Vor dem Kauf</h3>
               <p className="text-base leading-relaxed text-muted">
                 Diese Fehler kosten am Ende Zeit oder Geld — und lassen sich alle vermeiden:
               </p>
@@ -1288,7 +1287,7 @@ export default function OscamIcamKaufenPage() {
               </ul>
               <h3 className="mt-2 text-base font-semibold text-foreground">Bei der Konfiguration</h3>
               <p className="text-base leading-relaxed text-muted">
-                Auch nach der richtigen Anbieterwahl scheitern viele Einrichtungen an denselben
+                Auch nach einer guten Kaufentscheidung scheitern viele Einrichtungen an denselben
                 technischen Details:
               </p>
               <div className="flex flex-col divide-y divide-border overflow-hidden rounded-2xl border border-border">

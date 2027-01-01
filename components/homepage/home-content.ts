@@ -124,9 +124,9 @@ export const faqItems: FaqItem[] = [
       "Mit OSCam Subscription ist meist ein laufender Service rund um OSCam gemeint – etwa Einrichtung, Pflege der Konfiguration und technischer Support über einen bestimmten Zeitraum. Die Software OSCam selbst ist frei verfügbar. Wichtig: Für den Empfang verschlüsselter Pay-TV-Programme benötigen Sie in jedem Fall ein eigenes, rechtmäßig erworbenes Abonnement des jeweiligen Programmanbieters.",
   },
   {
-    question: "Kann ich OSCam kaufen?",
+    question: "Was macht ein OSCam iCam Anbieter – und was nicht?",
     answer:
-      "OSCam ist Open-Source-Software und wird nicht im klassischen Sinn verkauft. Wenn von „OSCam kaufen“ oder „OSCam iCam kaufen“ die Rede ist, geht es in der Praxis um Dienstleistungen wie Installation, Konfiguration und Support. Lassen Sie sich vorab genau erklären, welche Leistungen enthalten sind.",
+      "Ein OSCam iCam Anbieter bietet Information, Einrichtung und technischen Support für OSCam und iCam auf Enigma2-Receivern. Die Software selbst ist Open Source; bezahlt wird die Dienstleistung. Zugangsdaten, Serverdaten oder Kanäle gehören nicht dazu: Der Empfang verschlüsselter Programme setzt immer ein eigenes, gültiges Abonnement beim jeweiligen Programmanbieter voraus. Umfang, Pakete und Preise finden Sie unter „OSCam iCam kaufen“.",
   },
   {
     question: "Läuft OSCam auf jedem Enigma2-Receiver?",
