@@ -169,8 +169,8 @@ export default function TermsPage() {
               <h2 className="text-xl font-semibold text-foreground">10. Kontakt</h2>
               <p className="text-sm leading-relaxed text-muted">
                 Fragen zu diesen AGB richten Sie bitte an{" "}
-                <a href="mailto:contactipm3tv@gmail.com" className="text-aqua underline underline-offset-4">
-                  contactipm3tv@gmail.com
+                <a href="mailto:contactipm3utv@gmail.com" className="text-aqua underline underline-offset-4">
+                  contactipm3utv@gmail.com
                 </a>{" "}
                 oder über unsere{" "}
                 <Link href="/contact" className="text-aqua underline underline-offset-4">

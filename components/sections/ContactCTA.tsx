@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/Button";
 import { ScrollReveal } from "@/components/ui/ScrollReveal";
 import { WHATSAPP_DEFAULT_LINK } from "@/lib/whatsapp";
 
-const TELEGRAM_LINK = "https://t.me/+33753411326";
+const TELEGRAM_LINK = "https://t.me/Ipm3utv98";
 
 export function ContactCTA() {
   return (

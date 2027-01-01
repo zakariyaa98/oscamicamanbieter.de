@@ -77,7 +77,7 @@ const organizationJsonLd = {
     "OSCam-iCam erklärt OSCam und iCam für Enigma2-Receiver und bietet technischen Support bei der Einrichtung und Konfiguration.",
   contactPoint: {
     "@type": "ContactPoint",
-    email: "contactipm3tv@gmail.com",
+    email: "contactipm3utv@gmail.com",
     contactType: "customer support",
     areaServed: "DE",
     availableLanguage: ["German"],

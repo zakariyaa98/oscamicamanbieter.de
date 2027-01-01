@@ -90,7 +90,7 @@ export function Footer() {
       <div className="border-t border-border">
         <div className="mx-auto flex w-full max-w-7xl flex-col gap-2 px-5 py-6 text-xs text-muted sm:flex-row sm:items-center sm:justify-between sm:px-8 lg:px-10">
           <p>© {new Date().getFullYear()} OSCam-iCam. Alle Rechte vorbehalten.</p>
-          <p>contactipm3tv@gmail.com</p>
+          <p>contactipm3utv@gmail.com</p>
         </div>
       </div>
 

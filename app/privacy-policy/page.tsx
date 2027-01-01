@@ -53,8 +53,8 @@ export default function PrivacyPolicyPage() {
               <p className="text-base leading-relaxed text-muted">
                 Verantwortlich für die Datenverarbeitung im Sinne der DSGVO ist OSCam-iCam. Bei Fragen zum
                 Datenschutz erreichen Sie uns unter{" "}
-                <a href="mailto:contactipm3tv@gmail.com" className="text-aqua underline underline-offset-4">
-                  contactipm3tv@gmail.com
+                <a href="mailto:contactipm3utv@gmail.com" className="text-aqua underline underline-offset-4">
+                  contactipm3utv@gmail.com
                 </a>
                 .
               </p>
@@ -216,8 +216,8 @@ export default function PrivacyPolicyPage() {
               </ul>
               <p className="text-base leading-relaxed text-muted">
                 Zur Ausübung dieser Rechte genügt eine formlose Nachricht an{" "}
-                <a href="mailto:contactipm3tv@gmail.com" className="text-aqua underline underline-offset-4">
-                  contactipm3tv@gmail.com
+                <a href="mailto:contactipm3utv@gmail.com" className="text-aqua underline underline-offset-4">
+                  contactipm3utv@gmail.com
                 </a>
                 .
               </p>
@@ -271,8 +271,8 @@ export default function PrivacyPolicyPage() {
               </h2>
               <p className="text-sm leading-relaxed text-muted">
                 Bei Fragen zu dieser Datenschutzerklärung oder zur Ausübung Ihrer Rechte erreichen Sie uns unter{" "}
-                <a href="mailto:contactipm3tv@gmail.com" className="text-aqua underline underline-offset-4">
-                  contactipm3tv@gmail.com
+                <a href="mailto:contactipm3utv@gmail.com" className="text-aqua underline underline-offset-4">
+                  contactipm3utv@gmail.com
                 </a>{" "}
                 oder über unsere{" "}
                 <Link href="/contact" className="text-aqua underline underline-offset-4">

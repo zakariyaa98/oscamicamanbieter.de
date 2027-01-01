@@ -40,8 +40,8 @@ const contactChannels = [
   },
   {
     label: "E-Mail",
-    value: "contactipm3tv@gmail.com",
-    href: "mailto:contactipm3tv@gmail.com",
+    value: "contactipm3utv@gmail.com",
+    href: "mailto:contactipm3utv@gmail.com",
     external: false,
     description: "Für alles, was etwas mehr Platz zum Erklären braucht.",
   },
